@@ -426,10 +426,7 @@ COO at **DevHatch Labs**, building intelligent systems where **AI (ML, NLP, RAG/
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sara12-2&theme=gruvbox"/>
 </p>
 
-<!-- Contribution Graph -->
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sara12-2&bg_color=1A1F13&color=BFCC94&line=808000&point=F5F1E3&area=true&hide_border=true"/>
-</p>
+
 
 ## 📫 Connect
 
