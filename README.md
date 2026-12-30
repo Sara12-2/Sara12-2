@@ -336,13 +336,6 @@ COO at **DevHatch Labs**, building intelligent systems where **AI (ML, NLP, RAG/
 
 ---
 
-## 🚧 In Progress
-
-- **ResumeMatch AI** — NLP tool scoring resume-to-job-description fit using TF-IDF/embedding similarity + spaCy skill extraction
-- **JobScout AI** — an autonomous multi-step agent that searches, scores, and drafts outreach for job/freelance postings
-
----
-
 ## 🛠 Tech Stack
 
 <table width="100%">
